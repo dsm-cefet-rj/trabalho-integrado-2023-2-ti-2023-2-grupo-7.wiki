@@ -5,15 +5,17 @@
 <body>
 <!--StartFragment-->
 
-Tipo de comunicação | Propósito | Frequência | Método de comunicação | Participantes | Entregável | Proprietário
--- | -- | -- | -- | -- | -- | --
-Reunião de equipe | Para acompanhar o progresso, discutir e resolver problemas, gerenciar riscos. | Semanalmente | Reunião on-line assíncrona via Microsoft Teams. | Gestores de projeto e desenvolvedores | Relatório de progresso Atualização do registro de risco Atas de reunião | PM
-Revisão de entregável | Mostrar ao professor da disciplina o progresso dos gestores de projeto | Semanalmente | Reunião presencial | Gestores de projeto e professor da disciplina | Relatório de status | PM
+Tipo de comunicação | Propósito | Frequência | Método de comunicação | Participantes | Entregável
+-- | -- | -- | -- | -- | --
+Reunião de Equipe de Gerência de Projetos de TI | Para dividir tarefas, discutir e resolver problemas. | Semanalmente | Reunião presencial no CEFET. | Gestores de projeto | Relatório de progresso nas tarefas.
+Reunião da Equipe de PSW | Para dividir tarefas, discutir e resolver problemas. | Semanalmente | Grupo no WhatsApp | Desenvolvedores | Relatório de progresso.
+Reuniões entre a equipe de Gerência e os Desenvolvedores | Para acompanhar o progresso, discutir e resolver problemas. | Semanalmente | Reunião on-line assíncrona via Microsoft Teams. | Gestores de projeto e desenvolvedores | Relatório de progresso.<br>Atualização do registro de risco.<br>Atas de reunião.
+Revisão de Entregável | Mostrar ao professor da disciplina o progresso dos gestores de projeto. | Semanalmente | Reunião presencial | Gestores de projeto e professor da disciplina | Relatório de status.<br>Revisão do projeto.
+Manutenção de Tarefas | Consultas de informação entre os gestores e redivisão de tarefas baseadas em imprevistos pessoais. | Sempre que necessário | Grupo no WhatsApp | Gestores de projeto | Nenhum
 
 <!--EndFragment-->
 </body>
 </html>
-
 * ## Regras básicas de comunicação
 
 As seguintes regras básicas serão aplicadas durante todo o ciclo de vida do projeto: 
@@ -46,6 +48,7 @@ Gerenciamento | Gestores de projeto | Casos relacionados a falta de comunicaçã
 
 Sistema/Ferramenta | Propósito | Modo de uso
 -- | -- | --
+WhatsApp | Consultar informações e comunicar imprevistos. | Vincular aplicativo ou website ao número de telefone.
 Microsoft Teams | Realização de reuniões de equipe | Login e senha.
 GitHub Wiki | Armazenamento dos entregáveis | Acesso on-line direto para leitura. Escrita restrita aos gestores de projeto
 
