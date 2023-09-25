@@ -16,6 +16,7 @@ Manutenção de Tarefas | Consultas de informação entre os gestores e redivis�
 <!--EndFragment-->
 </body>
 </html>
+
 * ## Regras básicas de comunicação
 
 As seguintes regras básicas serão aplicadas durante todo o ciclo de vida do projeto: 
