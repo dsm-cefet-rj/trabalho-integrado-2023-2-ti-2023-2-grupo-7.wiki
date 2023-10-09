@@ -11,4 +11,6 @@ Nome do Projeto | Grife Fashion
 
 
 * # Status Report
-![Captura de Tela (985)](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/edbf7e8b-7f27-4694-81f7-f893ad537a07)
+![Parte1](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/81d3476c-a252-4d66-b6bc-f93bb3eeae90)
+![Parte2](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/c8f2bd2f-f6d7-4979-8474-f334b5443a8c)
+
