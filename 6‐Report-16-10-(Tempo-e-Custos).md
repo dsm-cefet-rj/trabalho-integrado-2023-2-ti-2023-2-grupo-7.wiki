@@ -21,6 +21,7 @@ Solicitante informado | 16/10/2023
 
 
 * # Status Report
+![Captura de Tela (38)](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/fbf8bb1c-7d11-4e73-9b8a-b65148f9c8a0)
 
 
 * # Valor agregado e índices
