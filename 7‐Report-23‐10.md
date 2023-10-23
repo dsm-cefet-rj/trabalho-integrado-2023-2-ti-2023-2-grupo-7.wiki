@@ -35,3 +35,8 @@ Horas gastas|Horas planejadas|Data de atualização|Data de início do projeto|D
 ![Pt4](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/7581067e-73c8-4064-b6ec-4e26b08c50c0)
 
 ![ParteFinal](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/3e3d9cbe-5b31-426b-954c-9cc546070dd4)
+
+* # Qualidade
+
+Em virtude da não execução de nenhuma tarefa dos desenvolvedores, além de demora em obter respostas, não foi possível executar os planos de qualidade previstos.
+
