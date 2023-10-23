@@ -1,4 +1,6 @@
 * # Status Report
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/033ab9d1-7cf8-46c6-8b7f-d5178e057909)
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/09cec395-91b5-420b-832f-ace3711554ec)
 
 * # Valor agregado e índices
 
