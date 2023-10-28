@@ -18,3 +18,5 @@ Recursos de suporte | R$43,00 (2 horas)
 Resumo da análise | Foi preciso, de fato, atualizar o planejamento dos riscos. O risco R02 será removido, e definiremos uma reserva gerencial para os demais.
 Ação Recomendada | Atualizar
 Solicitante informado | 28/10/2023
+
+<i> [Report em progresso...] </i>
