@@ -93,3 +93,16 @@ R06 | Desenvolvedores insuficientes | Menos de 2 desenvolvedores atuando no proj
   * Risk Score <= 35: Chances moderadamente baixas de acontecer
   * Risk Score <= 70: Chances moderadamente altas de acontecer
   * Risk Score > 70: Provavelmente irá acontecer
+
+
+* ### Alterações após o CR03
+
+Id do risco | Nome do risco | Causas | Consequências | Impacto no calendário | Impacto de custo | Probabilidade de ocorrência (PO) | Impacto<br>(1-100) | Risk Score<br>(PO * Impacto) | Estratégia | Ação de resposta
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+R01 | Entrega com falha na experiência de usuário | Design não inuitivo, falhas de usabilidade, desempenho ruim | Perda de Clientes | 2-3 semanas | R$3.000,00-R$4.500,00 | 40% | 50 | 20 | Prevenir | Realizar testes de usabilidade, implementar melhorias com base no feedback dos usuários e dos stakeholders
+R02 | Entrega com falhas no sistema de pagamento | Integração inadequada com sistemas de pagamento, falhas de software | Perda de vendas, falha em compras | 2 semanas | R$3.000,00 | 20% | 100 | 20 | Prevenir | Reforçar testes de integração, monitorar transações
+R03 | Entrega com falhas no sistema de entrega, retorno e rastreio | Bugs no software, falhas de integração, erros durante o retorno | Atrasos na entrega, insatisfação do cliente | 2 semanas | R$3.000,00 | 30% | 80 | 24 | Mitigar | Reforçar testes de integração, corrigir bugs
+R04 | Entregas fora dos prazos | 1- Entregas dos desenvolvedores sendo realizadas fora dos prazos estipulados<br>2-Baixa comunicação entre desenvolvedores e gestores de projeto | Possíveis atrasos na entrega final do sistema | 2-5 semanas | R$3.000,00-R$7.500,00 | 50% | 90 | 45 | Prevenir | Aumentar as reuniões semanais entre gestores de projeto e desenvolvedores, para que seja possível acompanhar o desenvolvimento do projeto de modo mais frequente e detalhado
+R05 | Desenvolvedores insuficientes | Menos de 2 desenvolvedores atuando no projeto | Cancelamento do projeto por critério de desenvolvedores insuficientes | Cancelamento | Não se aplica | 5% | 100 | 5 | Aceitar | Nenhuma
+
+* **Reserva gerencial**: R$7.050,00
