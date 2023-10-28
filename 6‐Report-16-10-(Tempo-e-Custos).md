@@ -29,7 +29,8 @@ Horas gastas|Horas planejadas|Data de atualização|Data de início do projeto|D
 ------------|----------------|-------------------|-------------------------|----------------------------|-------------------|-------------------
 2856|5840|16/10/2023|04/12/2023|112 dias|47|80
 
-![Captura de Tela (44)](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/39107fa4-844d-4877-b124-b95905c92bca)
-![Captura de Tela (40)](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/6034d1f5-80cd-462a-9790-8e2db68e766d)
-![Captura de Tela (41)](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/6703ee27-c9e1-435f-8892-4531c3188066)
-![Captura de Tela (42)](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/c4fbb7c7-2231-4784-8094-b717f38f55eb)
+![Captura de Tela (997)](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/863aff11-135f-423d-9e47-f7ad17dd8830)
+![Captura de Tela (1004)](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/e51c9c6b-01f6-41eb-ac1a-2e8de2aa9dda)
+![Captura de Tela (1005)](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/17acc1d1-6cb9-4b47-8a45-db32ff3818d9)
+![Captura de Tela (1006)](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/c28bd5de-542b-49e7-853d-9b2e3c3f9521)
+
