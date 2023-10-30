@@ -21,7 +21,11 @@ Solicitante informado | 28/10/2023
 
 * # Status Report
 
-* # Recursos
+* # Valor agregado e índices
+Horas gastas|Horas planejadas|Data de atualização|Data de início do projeto|Duração planejada do projeto|Entregas concluídas|Entregas planejadas
+------------|----------------|-------------------|-------------------------|----------------------------|-------------------|-------------------
+2986|5840|30/10/2023|04/12/2023|112 dias|49|80
+
 ![Captura de Tela (49)](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/6907e5df-b3c8-4d0e-82e5-da3a7528021a)
 ![Captura de Tela (50)](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/450ae77c-2a56-49ee-b8df-62bfaf0030cb)
 ![Captura de Tela (51)](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/a90e64d8-e4e6-4862-9d30-407bfc398f60)
