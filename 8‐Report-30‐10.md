@@ -36,5 +36,6 @@ Horas gastas|Horas planejadas|Data de atualização|Data de início do projeto|D
 * Data: 28/10/2023 - 30/10/2023
 * Envolvidos: Joel Rosa Tavares e Luiz Andre de Souza
 ![ReuniaoSemanal3010](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/19901b62-bf13-4df5-8be2-b19fa7b8ec20)
+![Captura de Tela (52)](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/c916c2f5-ab43-4b15-9832-4b4cb70f7910)
 
 <i> [Report em progresso...] </i>
