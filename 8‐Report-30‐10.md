@@ -39,6 +39,16 @@ Horas gastas|Horas planejadas|Data de atualização|Data de início do projeto|D
 ![ReuniaoSemanal3010](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/19901b62-bf13-4df5-8be2-b19fa7b8ec20)
 ![Captura de Tela (52)](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/c916c2f5-ab43-4b15-9832-4b4cb70f7910)
 
+* ### Revisão de entregável
+* Envolvidos: Diogo Silveira Mendonça, Cauan Coutinho Forte, Joel Rosa Tavares, Lucca Sezini Amigo
+* Data: 23/10/2023
+Nessa revisão, foram apresentados os Reports semanais dos dias 23/10, 16/10 e 09/10
+Principais pontos discutidos:
+1. Change Requests feitos pela equipe de gerência, que foram necessários para reports mais precisos
+1. Melhorias necessários no monitoramento e controle dos recursos, já que não é necessário que todas as tarefas possuam dados como valor agregado e outros índices relacionados
+1. Situação em relação a equipe de desenvolvedores, que até o dia em que ocorreu a revisão, não haviam realizado um commit no GitHub
+1. Direcionamento em relação ao monitoramento e controle da qualidade: Enquanto não houver um avanço da equipe de desenvolvedores, realizar os testes de qualidade com o front-end
+
 * # Qualidade
 
 * # Riscos
