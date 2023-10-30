@@ -43,6 +43,18 @@ Horas gastas|Horas planejadas|Data de atualização|Data de início do projeto|D
 
 * # Riscos
 
+ID do Risco | Nome do Risco | Status | Plano de ação efetuado (Se houver) | Recursos usados
+-- | -- | -- | -- | --
+R01 | Entrega com falha na experiência de usuário | Sob Controle | Nenhum | R$ 0,00
+R02 | Entrega com falhas no sistema de pagamento | Sob Controle | Nenhum | R$ 0,00
+R03 | Entrega com falhas no sistema de entrega, retorno e rastreio | Sob Controle | Nenhum | R$ 0,00
+R04 | Entregas fora dos prazos | Com ocorrência | Adiantamos as reuniões semanais que ocorriam aos domingos um dia antes dos reports semanais para sábado de manhã ou sexta à tarde | R$ 46,00
+R05 | Desenvolvedores insuficientes | Sob Controle | Nenhum | R$ 0,00
+
+Reserva planejada | Reserva atual
+-- | --
+R$ 7.050,00 | R$ 7.004,00
+
 * # Partes interessadas
 
 Partes interessadas | Engajamento planejado | Engajamento Atual | Justificativa
