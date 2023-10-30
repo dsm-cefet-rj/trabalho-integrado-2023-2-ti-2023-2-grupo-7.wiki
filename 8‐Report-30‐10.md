@@ -20,6 +20,9 @@ Ação Recomendada | Atualizar
 Solicitante informado | 28/10/2023
 
 * # Status Report
+![Screenshot_20231030-185734_Microsoft 365 (Office)](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/f6f5e8e4-d76e-470a-a1f4-ea013482d4c1)
+![Screenshot_20231030-185847_Microsoft 365 (Office)](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/d7babdff-8515-4335-b230-e87a47c26451)
+
 
 * # Valor agregado e índices
 Horas gastas|Horas planejadas|Data de atualização|Data de início do projeto|Duração planejada do projeto|Entregas concluídas|Entregas planejadas
@@ -50,9 +53,8 @@ Principais pontos discutidos:
 1. Direcionamento em relação ao monitoramento e controle da qualidade: Enquanto não houver um avanço da equipe de desenvolvedores, realizar os testes de qualidade com o front-end
 
 * ### Reunião de equipe de gerência de projetos de TI
-![Pt1](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/
+![Pt1](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/2182f88d-f698-446f-ba04-8384ea7e89f5)
 ![Pt2](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/9c27cbf3-93c0-429c-a736-b8138580c6b7)
-assets/108430269/2182f88d-f698-446f-ba04-8384ea7e89f5)
 ![Pt3](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/ac868318-bed0-4e6c-a152-4f29e79d166a)
 ![Pt4](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/735a1946-fa84-4ab5-ad46-08a82cdfee7c)
 ![Pt5](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/e4747ea3-7618-47bf-8204-55a3c25a2562)
