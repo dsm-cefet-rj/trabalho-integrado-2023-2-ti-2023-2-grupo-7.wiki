@@ -35,7 +35,28 @@ Horas gastas|Horas planejadas|Data de atualização|Data de início do projeto|D
 * ### Reunião semanal
 * Data: 28/10/2023 - 30/10/2023
 * Envolvidos: Joel Rosa Tavares e Luiz Andre de Souza
+
 ![ReuniaoSemanal3010](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/19901b62-bf13-4df5-8be2-b19fa7b8ec20)
 ![Captura de Tela (52)](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/c916c2f5-ab43-4b15-9832-4b4cb70f7910)
+
+* # Qualidade
+
+* # Riscos
+
+* # Partes interessadas
+
+Partes interessadas | Engajamento planejado | Engajamento Atual | Justificativa
+-- | -- | -- | --
+Equipe de desenvolvimento | Muito envolvido | Envolvido | Tem envolvimento direto no desenvolvimento
+Gerentes de projeto | Muito envolvido | Muito envolvido | Gerencia e faz a comunicação do projeto
+Project Owner | Muito envolvido | Muito envolvido | Define os requisitos e prioridades
+
+* ### Justificativas:  
+
+* Project Owner: É muito engajado pois é quem define os requisitos e seleciona as prioridades, se mantém constantemente vendo progresso e realizando perguntas. 
+
+* Equipe de desenvolvimento: É envolvido pois está constantemente realizando atualizações no software da loja, o seu envolvimento atual definido não necessariamente condiz com o engajamento real, pois é influenciado pelas entregas no prazo, e não necessariamente com a realização ou não das tarefas. 
+
+* Gerentes de projeto: Como são responsáveis pela gerência das tarefas do projeto, devem estar envolvidos e tem realizado entregas de acordo semanalmente. 
 
 <i> [Report em progresso...] </i>
