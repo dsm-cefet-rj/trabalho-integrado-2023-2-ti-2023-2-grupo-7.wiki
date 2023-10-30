@@ -49,6 +49,19 @@ Principais pontos discutidos:
 1. Situação em relação a equipe de desenvolvedores, que até o dia em que ocorreu a revisão, não haviam realizado um commit no GitHub
 1. Direcionamento em relação ao monitoramento e controle da qualidade: Enquanto não houver um avanço da equipe de desenvolvedores, realizar os testes de qualidade com o front-end
 
+* ### Reunião de equipe de gerência de projetos de TI
+![Pt1](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/
+![Pt2](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/9c27cbf3-93c0-429c-a736-b8138580c6b7)
+assets/108430269/2182f88d-f698-446f-ba04-8384ea7e89f5)
+![Pt3](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/ac868318-bed0-4e6c-a152-4f29e79d166a)
+![Pt4](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/735a1946-fa84-4ab5-ad46-08a82cdfee7c)
+![Pt5](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/e4747ea3-7618-47bf-8204-55a3c25a2562)
+![Pt6](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/56346737-4872-46c2-9caf-00cacf1e0f8d)
+![Pt7](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/269c6593-7874-4e5f-80ac-fb92b3497fe3)
+![PtPenultimo](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/5494e53b-401e-4eda-a3d2-055319bcc945)
+![Ptultimo](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/a4b86580-5047-4062-be8f-99bb269bc494)
+
+
 * # Qualidade
 
 * # Riscos
