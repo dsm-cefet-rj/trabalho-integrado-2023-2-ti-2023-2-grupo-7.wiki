@@ -90,8 +90,8 @@ Enzo Moraes Chermont Michelotto (GPTI) |  |  |  |  | AD |
 Joel Tavares Rosa (GPTI) |  |  |  |  |  | AD
 Lucca Sezini Amigo (GPTI) |  |  |  |  | AD |
 Andressa Dos Santos Oliveira (PSW) |  |  |  |  | AD | 
-Luiz André de Souza (PSW) |  |  |  |  | AD |
-Pedro Henrique Jaoulack de Carvalho (PSW) |  | AD |  |  |  |
+Luiz André de Souza (PSW) |  |  |  |  |  | AD
+Pedro Henrique Jaoulack de Carvalho (PSW) |  | A |  | D |  |
 Clientes |  | AD |  |  |  |
 
 <i> [Report em progresso...] </i>
