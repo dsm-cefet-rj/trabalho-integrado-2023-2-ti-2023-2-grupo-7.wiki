@@ -84,23 +84,14 @@ R$ 7.050,00 | R$ 7.004,00
 
 Partes interessadas | Inconsistente | Não Informado | Resistente | Neutro | Apoiador | Líder
 -- | -- | -- | -- | -- | -- | --
-Diogo Silveira Mendonça (Professor) | Muito envolvido | Envolvido | Tem envolvimento direto no desenvolvimento | 
-Lucca Sezini Amigo | Muito envolvido | Muito envolvido | Gerencia e faz a comunicação do projeto
-Cauan Coutinho Forte | Muito envolvido | Muito envolvido | Define os requisitos e prioridades
-Equipe de desenvolvimento | Muito envolvido | Envolvido | Tem envolvimento direto no desenvolvimento | 
-Gerentes de projeto | Muito envolvido | Muito envolvido | Gerencia e faz a comunicação do projeto
-Project Owner | Muito envolvido | Muito envolvido | Define os requisitos e prioridades
-Equipe de desenvolvimento | Muito envolvido | Envolvido | Tem envolvimento direto no desenvolvimento | 
-Gerentes de projeto | Muito envolvido | Muito envolvido | Gerencia e faz a comunicação do projeto
-Project Owner | Muito envolvido | Muito envolvido | Define os requisitos e prioridades
-Project Owner | Muito envolvido | Muito envolvido | Define os requisitos e prioridades
-
-* ### Justificativas:  
-
-* Project Owner: É muito engajado pois é quem define os requisitos e seleciona as prioridades, se mantém constantemente vendo progresso e realizando perguntas. 
-
-* Equipe de desenvolvimento: É envolvido pois está constantemente realizando atualizações no software da loja, o seu envolvimento atual definido não necessariamente condiz com o engajamento real, pois é influenciado pelas entregas no prazo, e não necessariamente com a realização ou não das tarefas. 
-
-* Gerentes de projeto: Como são responsáveis pela gerência das tarefas do projeto, devem estar envolvidos e tem realizado entregas de acordo semanalmente. 
+Diogo Silveira Mendonça (Professor) |  |  |  |  | AD |
+Cauan Coutinho Forte (GPTI) |  |  |  |  | AD |
+Enzo Moraes Chermont Michelotto (GPTI) |  |  |  |  | AD |
+Joel Tavares Rosa (GPTI) |  |  |  |  |  | AD
+Lucca Sezini Amigo (GPTI) |  |  |  |  | AD |
+Andressa Dos Santos Oliveira (PSW) |  |  |  |  |  | AD
+Luiz André de Souza (PSW) |  |  |  |  | AD |
+Pedro Henrique Jaoulack de Carvalho (PSW) |  |  |  |  | AD |
+Clientes |  | AD |  |  |  |
 
 <i> [Report em progresso...] </i>
