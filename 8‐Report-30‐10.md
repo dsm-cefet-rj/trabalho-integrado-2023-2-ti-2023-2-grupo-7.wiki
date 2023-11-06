@@ -82,10 +82,17 @@ R$ 7.050,00 | R$ 7.004,00
 
 * # Partes interessadas
 
-Partes interessadas | Engajamento planejado | Engajamento Atual | Justificativa
--- | -- | -- | --
-Equipe de desenvolvimento | Muito envolvido | Envolvido | Tem envolvimento direto no desenvolvimento
+Partes interessadas | Inconsistente | Não Informado | Resistente | Neutro | Apoiador | Líder
+-- | -- | -- | -- | -- | -- | --
+Diogo Silveira Mendonça (Professor) | Muito envolvido | Envolvido | Tem envolvimento direto no desenvolvimento | 
+Lucca Sezini Amigo | Muito envolvido | Muito envolvido | Gerencia e faz a comunicação do projeto
+Cauan Coutinho Forte | Muito envolvido | Muito envolvido | Define os requisitos e prioridades
+Equipe de desenvolvimento | Muito envolvido | Envolvido | Tem envolvimento direto no desenvolvimento | 
 Gerentes de projeto | Muito envolvido | Muito envolvido | Gerencia e faz a comunicação do projeto
+Project Owner | Muito envolvido | Muito envolvido | Define os requisitos e prioridades
+Equipe de desenvolvimento | Muito envolvido | Envolvido | Tem envolvimento direto no desenvolvimento | 
+Gerentes de projeto | Muito envolvido | Muito envolvido | Gerencia e faz a comunicação do projeto
+Project Owner | Muito envolvido | Muito envolvido | Define os requisitos e prioridades
 Project Owner | Muito envolvido | Muito envolvido | Define os requisitos e prioridades
 
 * ### Justificativas:  
