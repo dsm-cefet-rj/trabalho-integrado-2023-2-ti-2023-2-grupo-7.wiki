@@ -22,7 +22,17 @@
 1. O professor apontou que o controle das partes interessadas deve mostrar todos os indivíduos do projeto individualmente, e não como um agrupamento, como estava antes
 
 * # Qualidade
+Ocorreram as seguintes melhorias com relações a erros apontados anteriormente:
+1. O erro que ocorria no texto no cenário do Q01 foi corrigido
+1. O usuário não pode mais incluir um produto preenchendo o campo preço com um valor não numérico (como ocorria no Q02). Apesar disso, não há um feedback visual para o usuário de que é por essa razão que ele não consegue incluir o novo produto.
+1. O campo estoque dos produtos não se torna mais NaN, como no Q03. Porém, esse campo ainda pode não receber valor, ou até mesmo um valor negativo 
 
+Foram descobertos novos problemas
+* (Q06): Como dito anteriormente, o valor do estoque dos produtos pode receber um valor negativo
+* (Q07): Apesar do login estar funcional, as informações do usuário não são atualizadas quando o usuário está logado
+* (Q08): Usuários logados como clientes conseguem ter acesso a funções do administrador
+
+Por fim, ainda há ocorrências dos problemas Q04 e Q05 
 * # Riscos
 
 * # Partes interessadas
