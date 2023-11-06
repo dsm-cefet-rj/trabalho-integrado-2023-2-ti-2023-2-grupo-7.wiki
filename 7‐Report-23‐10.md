@@ -41,3 +41,16 @@ Horas gastas|Horas planejadas|Data de atualização|Data de início do projeto|D
 
 Em virtude da não execução de nenhuma tarefa dos desenvolvedores, além de demora em obter respostas, não foi possível executar os planos de qualidade previstos.
 
+Os seguintes erros foram encontrados ao testar o front-end
+
+* Ao retirar todos os produtos do carrinho e adicionar um novo, haverá um erro no texto do valor total:
+![Captura de Tela (1015)](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/1e78d1d0-215a-4d65-88ec-381cbbdf94a7)
+
+* O usuário pode incluir um novo produto preenchendo o campo "preço" com um valor que não é numérico, resultando em "NaN", ao tentar incluí-lo no carrinho
+![Captura de Tela (1017)](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/108430269/95383fa5-c096-41b7-8aab-172cbee58424)
+
+* Possibilidade de deixar um produto sem um valor de estoque, tornando o campo estoque como "NaN"
+
+* Ao finalizar uma compra, ainda não é criado um pedido com seus respectivos dados
+
+* Ao editar os dados do usuário, não há retenção de dados ao trocar de telas.
