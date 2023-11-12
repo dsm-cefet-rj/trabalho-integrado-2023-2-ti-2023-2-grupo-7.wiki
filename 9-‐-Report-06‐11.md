@@ -45,3 +45,14 @@ Por fim, ainda há ocorrências dos problemas Q04 e Q05
 * # Riscos
 
 * # Partes interessadas
+Partes interessadas | Inconsistente | Não Informado | Resistente | Neutro | Apoiador | Líder
+-- | -- | -- | -- | -- | -- | --
+Diogo Silveira Mendonça (Professor) |  |  |  |  | AD |
+Cauan Coutinho Forte (GPTI) |  |  |  |  | AD |
+Enzo Moraes Chermont Michelotto (GPTI) |  |  |  |  | AD |
+Joel Tavares Rosa (GPTI) |  |  |  |  |  | AD
+Lucca Sezini Amigo (GPTI) |  |  |  |  | AD |
+Andressa Dos Santos Oliveira (PSW) |  |  |  |  | AD | 
+Luiz André de Souza (PSW) |  |  |  |  |  | AD
+Pedro Henrique Jaoulack de Carvalho (PSW) |  |  |  |  | AD |
+Clientes |  | AD |  |  |  |
