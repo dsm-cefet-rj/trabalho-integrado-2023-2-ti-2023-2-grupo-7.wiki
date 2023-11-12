@@ -50,7 +50,7 @@ Partes interessadas | Inconsistente | Não Informado | Resistente | Neutro | Apo
 Diogo Silveira Mendonça (Professor) |  |  |  |  | AD |
 Cauan Coutinho Forte (GPTI) |  |  |  |  | AD |
 Enzo Moraes Chermont Michelotto (GPTI) |  |  |  |  | AD |
-Joel Tavares Rosa (GPTI) |  |  |  |  |  | AD
+Joel Rosa Tavares(GPTI) |  |  |  |  |  | AD
 Lucca Sezini Amigo (GPTI) |  |  |  |  | AD |
 Andressa Dos Santos Oliveira (PSW) |  |  |  |  | AD | 
 Luiz André de Souza (PSW) |  |  |  |  |  | AD
