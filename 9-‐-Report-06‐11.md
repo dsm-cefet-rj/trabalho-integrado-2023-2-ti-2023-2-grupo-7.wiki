@@ -1,5 +1,9 @@
 * # Status Report
 
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/143222544/f3598454-4f8d-4860-9b74-1ff57ad99886)
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/143222544/ab8c02a1-2781-47d2-9520-3a84f3c7a5da)
+
+
 * # Valor agregado e índices
 Horas gastas|Horas planejadas|Data de atualização|Data de início do projeto|Duração planejada do projeto|Entregas concluídas|Entregas planejadas
 ------------|----------------|-------------------|-------------------------|----------------------------|-------------------|-------------------
