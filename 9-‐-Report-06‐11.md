@@ -53,7 +53,7 @@ ID do Risco | Nome do Risco | Status | Plano de ação efetuado (Se houver) | Re
 R01 | Entrega com falha na experiência de usuário | Sob Controle | Nenhum | R$ 0,00
 R02 | Entrega com falhas no sistema de pagamento | Sob Controle | Nenhum | R$ 0,00
 R03 | Entrega com falhas no sistema de entrega, retorno e rastreio | Sob Controle | Nenhum | R$ 0,00
-R04 | Entregas de relatórios fora dos prazos por partes dos desenvolvedores | Sob Controle | Nenhum | R$ 00,00
+R04 | Entregas de relatórios fora dos prazos por partes dos desenvolvedores | Sob Controle | Nenhum | R$ 0,00
 R05 | Desenvolvedores insuficientes | Sob Controle | Nenhum | R$ 0,00
 
 Reserva planejada | Reserva atual
