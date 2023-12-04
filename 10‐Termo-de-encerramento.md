@@ -13,5 +13,40 @@ Riscos | Conseguimos identificar um risco com   ocorrência no decorrer do proje
 Aquisições | Como o   projeto não envolveu nenhuma aquisição ou contrato, esse tópico não se aplica | Como o   projeto não envolveu nenhuma aquisição ou contrato, esse tópico não se aplica
 Partes Interessadas | Conseguimos identificar todas as partes   interessadas envolvidas no projeto, e suas atuações nele.   <br>   Isso foi possível graças a comunicação feita   entre os gestores de projeto e os desenvolvedores, aos registros presentes no   Microsoft Teams e no Github e a análise do contexto em que esse projeto iria   ser inserido.   <br>   Podemos manter essa estratégia para a análise   das partes interessadas em próximos projetos, porém, melhorando a comunicação   entre gestores e desenvolvedores, para que continue possível identificar o   quão participantes todos estão | Ocorreu   apenas uma falha na identificação da atuação dos desenvolvedores no projeto   <br>   A causa dela foi a comunicação entre os   próprios desenvolvedores que falhou.   <br>   Para próximos projetos, seria interessante   tornar a comunicação entre eles mais acessível aos gestores de projeto, para   que assim pudéssemos ficar mais antenados ao que eles decidissem.
 
-*# Gestão de Riscos
+* # Gestão de riscos
+
+<html>
+<body>
+<!--StartFragment-->
+
+Id do risco | Nome do risco | Causas | Consequências | Impacto no calendário | Impacto de custo | Probabilidade de ocorrência (PO) | Impacto<br>(1-100) | Risk Score<br>(PO * Impacto) | Estratégia | Ação de resposta
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+R01 | Entrega com falha na experiência de usuário | Design não inuitivo, falhas de usabilidade, desempenho ruim | Perda de Clientes | 2-3 semanas | R$3.000,00-R$4.500,00 | 40% | 50 | 20 | Prevenir | Realizar testes de usabilidade, implementar melhorias com base no feedback dos usuários e dos stakeholders
+R02 | Indisponibilidade do site | Falhas de servidor, erros de configuração | Perda de vendas | 2 semanas | R$3.000,00 | 10% | 100 | 10 | Mitigar | Implementar redundância dos servidores, aplicar plano de recuperação
+R03 | Entrega com falhas no sistema de pagamento | Integração inadequada com sistemas de pagamento, falhas de software | Perda de vendas, falha em compras | 2 semanas | R$3.000,00 | 20% | 100 | 20 | Prevenir | Reforçar testes de integração, monitorar transações
+R04 | Entrega com falhas no sistema de entrega, retorno e rastreio | Bugs no software, falhas de integração, erros durante o retorno | Atrasos na entrega, insatisfação do cliente | 2 semanas | R$3.000,00 | 30% | 80 | 24 | Mitigar | Reforçar testes de integração, corrigir bugs
+R05 | Entregas fora dos prazos | 1- Entregas dos desenvolvedores sendo realizadas fora dos prazos estipulados<br>2-Baixa comunicação entre desenvolvedores e gestores de projeto | Possíveis atrasos na entrega final do sistema | 2-5 semanas | R$3.000,00-R$7.500,00 | 50% | 90 | 45 | Prevenir | Aumentar as reuniões semanais entre gestores de projeto e desenvolvedores, para que seja possível acompanhar o desenvolvimento do projeto de modo mais frequente e detalhado
+R06 | Desenvolvedores insuficientes | Menos de 2 desenvolvedores atuando no projeto | Cancelamento do projeto por critério de desenvolvedores insuficientes | Cancelamento | Não se aplica | 5% | 100 | 5 | Aceitar | Nenhuma
+
+<!--EndFragment-->
+</body>
+</html>
+
+* ## Métricas usadas quanto ao Risk Score
+  * Risk Score <= 15: Provavelmente não irá acontecer
+  * Risk Score <= 35: Chances moderadamente baixas de acontecer
+  * Risk Score <= 70: Chances moderadamente altas de acontecer
+  * Risk Score > 70: Provavelmente irá acontecer
+
+
+* ### Alterações após o CR03
+
+Id do risco | Nome do risco | Causas | Consequências | Impacto no calendário | Impacto de custo | Probabilidade de ocorrência (PO) | Impacto<br>(1-100) | Risk Score<br>(PO * Impacto) | Estratégia | Ação de resposta
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+R01 | Entrega com falha na experiência de usuário | Design não inuitivo, falhas de usabilidade, desempenho ruim | Perda de Clientes | 2-3 semanas | R$3.000,00-R$4.500,00 | 40% | 50 | 20 | Prevenir | Realizar testes de usabilidade, implementar melhorias com base no feedback dos usuários e dos stakeholders
+R02 | Entrega com falhas no sistema de pagamento | Integração inadequada com sistemas de pagamento, falhas de software | Perda de vendas, falha em compras | 2 semanas | R$3.000,00 | 20% | 100 | 20 | Prevenir | Reforçar testes de integração, monitorar transações
+R03 | Entrega com falhas no sistema de entrega, retorno e rastreio | Bugs no software, falhas de integração, erros durante o retorno | Atrasos na entrega, insatisfação do cliente | 2 semanas | R$3.000,00 | 30% | 80 | 24 | Mitigar | Reforçar testes de integração, corrigir bugs
+R04 | Entregas fora dos prazos | 1- Entregas dos desenvolvedores sendo realizadas fora dos prazos estipulados<br>2-Baixa comunicação entre desenvolvedores e gestores de projeto | Possíveis atrasos na entrega final do sistema | 2-5 semanas | R$3.000,00-R$7.500,00 | 50% | 90 | 45 | Prevenir | Aumentar as reuniões semanais entre gestores de projeto e desenvolvedores, para que seja possível acompanhar o desenvolvimento do projeto de modo mais frequente e detalhado
+R05 | Desenvolvedores insuficientes | Menos de 2 desenvolvedores atuando no projeto | Cancelamento do projeto por critério de desenvolvedores insuficientes | Cancelamento | Não se aplica | 5% | 100 | 5 | Aceitar | Nenhuma
+
 
