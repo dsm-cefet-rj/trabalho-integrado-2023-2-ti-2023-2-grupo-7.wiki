@@ -92,10 +92,9 @@ Protótipo de Tela | 11 dias | 23 dias
 Componetização do Front-End com React | 12 dias | 7 dias
 Implementação do CRUD | 10 dias | 7 dias
 Back-End | 35 dias | 49 dias
-Back-End com variáveis locais | 5 dias | 14 dias
 Back-End com MongoDB | 10 dias | 14 dias
 Implementar Autenticação | 10 dias | 7 dias
-Implementar Https | 5 dias | 14 dias
+
 
 ### 4.4 Desempenho de Qualidade
 
