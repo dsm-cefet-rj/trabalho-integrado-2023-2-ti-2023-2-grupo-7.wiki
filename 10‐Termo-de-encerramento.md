@@ -1,3 +1,21 @@
+* # 2. Objetivo do Relatório de Encerramento do Projeto 
+
+   O Relatório de Conclusão do Projeto é o documento final produzido para o projeto e é usado pelo patrocinador, pelo comitê diretor e pela alta administração para avaliar o sucesso do projeto, identificar as melhores práticas para projetos futuros, resolver todas as questões em aberto e encerrar formalmente o projeto. 
+
+* # 3. Metas do relatório de encerramento do projeto 
+
+   Este Relatório de Encerramento do Projeto foi criado para atingir os seguintes objetivos: 
+
+     - Liberar qualquer orçamento restante para o projeto 
+
+     - Valide os marcos e o sucesso do projeto 
+
+     - Confirme questões, riscos e recomendações pendentes 
+
+     - Descreva as tarefas e atividades necessárias para encerrar o projeto 
+
+     - Identifique os destaques do projeto e as melhores práticas para projetos futuros 
+
 * # 4 Métricas do Projeto
 
    * # 4.1 Critérios de Sucesso
