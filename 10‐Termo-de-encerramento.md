@@ -1,6 +1,5 @@
-* # 5.2 Gestão de Aquisições
 
-* # 5.3 Gestão de riscos
+* # 5.2 Gestão de riscos
 
 * ## Métricas usadas quanto ao Risk Score
   * Risk Score <= 15: Provavelmente não irá acontecer
@@ -17,7 +16,7 @@ R04 | Entregas fora dos prazos | 1- Entregas dos desenvolvedores sendo realizada
 R05 | Desenvolvedores insuficientes | Menos de 2 desenvolvedores atuando no projeto | Cancelamento do projeto por critério de desenvolvedores insuficientes | Cancelamento | Não se aplica | 5% | 100 | 5 | Aceitar | Nenhuma | Haviam desenvolvedores suficientes
 
 
-* # 5.4 Relatório de lições aprendidas
+* # 5.3 Relatório de lições aprendidas
 
 Assunto | Lições de sucesso | Lições malsucedidas
 -- | -- | --
