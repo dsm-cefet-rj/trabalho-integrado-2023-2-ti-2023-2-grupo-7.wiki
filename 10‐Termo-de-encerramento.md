@@ -1,3 +1,5 @@
+* # 5.2 Gestão de Aquisições
+
 * # 5.3 Gestão de riscos
 
 * ## Métricas usadas quanto ao Risk Score
