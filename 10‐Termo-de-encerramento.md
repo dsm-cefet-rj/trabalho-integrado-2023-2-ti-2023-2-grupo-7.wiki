@@ -101,7 +101,7 @@ Realizar reuniões semanais com a equipe de gestores de projeto em conjunto com 
 
    ### 5.2 Gestão de riscos
 
-   * ## Métricas usadas quanto ao Risk Score
+     Métricas usadas quanto ao Risk Score
      * Risk Score <= 15: Provavelmente não irá acontecer
      * Risk Score <= 35: Chances moderadamente baixas de acontecer
      * Risk Score <= 70: Chances moderadamente altas de acontecer
