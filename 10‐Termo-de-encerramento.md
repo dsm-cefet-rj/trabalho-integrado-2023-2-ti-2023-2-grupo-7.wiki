@@ -5,7 +5,10 @@
 Nome do Projeto: | Grife Fashion
 -- | --
 Tamanho do Projeto |  
-Preparado por: | Cauan Coutinho Forte Enzo Moraes Chermont Michelotto Joel Rosa Tavares Lucca Sezini Amigo
+Preparado por: | Cauan Coutinho Forte 
+Enzo Moraes Chermont Michelotto 
+Joel Rosa Tavares 
+Lucca Sezini Amigo
 Data de Submissão: | 04/12/2023
 Project Owner | Diogo Mendonça
 
