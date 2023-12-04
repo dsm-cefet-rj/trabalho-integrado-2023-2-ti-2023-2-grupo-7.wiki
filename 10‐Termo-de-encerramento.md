@@ -1,3 +1,15 @@
+* # 5 Encerramento do Projeto
+
+* # 5.1 Gestão de Comunicação
+
+As comunicações entre gestores de projeto e desenvolvedores foram feitas principalmente pela plataforma Teams. Reuniões semanais assíncronas eram feitas para saber do andamento do projeto e das necessidades dos desenvolvedores.  
+As comunicações entre gestores de projetos foi feita presencialmente no CEFET/RJ - Maracanã e no Whatsapp. Elas eram para discutir o que foi feito e acompanhar o progresso da equipe. 
+
+As dos desenvolvedores eram pelo Whatsapp. Essas eram feitas para dividir tarefas, discutir e resolver problemas. 
+
+A maioria das comunicações foi feita de maneira satisfatória, com excessão da comunicação entre os gestores e desenvolvedores. Algumas vezes as respostas dos desenvolvedores por um tempo não existiram e por outro foram atrasadas. 
+
+Os gestores então tentaram contatar mais vezes, e sem um dia fixo os desenvolvedores em busca de resposta. 
 
 * # 5.2 Gestão de riscos
 
