@@ -1,4 +1,4 @@
-* # Relatório de conclusão do projeto 
+# Relatório de conclusão do projeto 
 
 * # 1. Informações do Projeto 
 
