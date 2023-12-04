@@ -1,6 +1,6 @@
 # Relatório de conclusão do projeto 
 
-* # 1. Informações do Projeto 
+## 1. Informações do Projeto 
 
 Nome do Projeto: | Grife Fashion
 -- | --
@@ -130,3 +130,4 @@ Comunicações | Conseguimos   realizar boa parte das comunicações planejadas 
 Riscos | Conseguimos identificar um risco com   ocorrência no decorrer do projeto. O R04, com relação aos prazos.   <br>   Isso porque conseguimos detectar que esse era   um dos riscos com mais probabilidade de ocorrer no projeto.   <br>   Como esse foi um risco que sabemos que tem   mais chance de ocorrência, podemos aprimorar nosso plano de ação para   tratá-lo. Com isso, ele poderá não só abrangir as entregas de relatórios,   como também as próprias tarefas dos desenvolvedores | Houve muitas reservas gerenciais que não foram   usados a maioria dos recursos planejados, como a reserva para os riscos, que,   planejados R$ 7050,00, foram usados R$46,00   <br>   Podemos apontar como causas erros que   cometemos ou avaliando no quanto que cada risco impactaria no projeto ou na   probabilidade de cada risco ocorrer.   <br>   Durante a fase de planejamento, poderíamos ter   reduzido a probabilidade e o custo dos riscos que não tiveram ocorrência,   para que assim a reserva gerencial destinada a eles não fosse tão grande   comparada ao custo real.
 Aquisições | Como o   projeto não envolveu nenhuma aquisição ou contrato, esse tópico não se aplica | Como o   projeto não envolveu nenhuma aquisição ou contrato, esse tópico não se aplica
 Partes Interessadas | Conseguimos identificar todas as partes   interessadas envolvidas no projeto, e suas atuações nele.   <br>   Isso foi possível graças a comunicação feita   entre os gestores de projeto e os desenvolvedores, aos registros presentes no   Microsoft Teams e no Github e a análise do contexto em que esse projeto iria   ser inserido.   <br>   Podemos manter essa estratégia para a análise   das partes interessadas em próximos projetos, porém, melhorando a comunicação   entre gestores e desenvolvedores, para que continue possível identificar o   quão participantes todos estão | Ocorreu   apenas uma falha na identificação da atuação dos desenvolvedores no projeto   <br>   A causa dela foi a comunicação entre os   próprios desenvolvedores que falhou.   <br>   Para próximos projetos, seria interessante   tornar a comunicação entre eles mais acessível aos gestores de projeto, para   que assim pudéssemos ficar mais antenados ao que eles decidissem.
+
