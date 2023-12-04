@@ -30,7 +30,7 @@ Project Owner | Diogo Mendonça
 
 ## 4 Métricas do Projeto
 
-   * # 4.1 Critérios de Sucesso
+   ### 4.1 Critérios de Sucesso
 
 Categoria | Critério | O que medir | Medição de Fechamento
 -- | -- | -- | --
@@ -38,7 +38,7 @@ Categoria | Critério | O que medir | Medição de Fechamento
   | Notificar no catálogo quando um produto estiver em suas últimas unidades | Notificar no catálogo quando um produto estiver em suas últimas unidades |  
   | Notificar ao cliente, no momento em que ele adiciona no carrinho, caso ele tente comprar mais unidades de um produto do que as presentes em estoque | Notificar ao cliente, no momento em que ele adiciona no carrinho, caso ele tente comprar mais unidades de um produto do que as presentes em estoque |  
 
-   * # 4.2 Desempenho Orçamentário 
+   ### 4.2 Desempenho Orçamentário 
 
 ![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/143222544/9c16f651-6610-4ff3-840d-4c11f2e0ae0f)
 
@@ -48,7 +48,7 @@ Categoria | Critério | O que medir | Medição de Fechamento
 
 
    
-   * # 4.3 Desempenho do Cronograma 
+   ### 4.3 Desempenho do Cronograma 
 
 Marco | Tempo Estimado | Tempo Real
 -- | -- | --
@@ -75,7 +75,7 @@ Back-End com MongoDB | 10 dias | 14 dias
 Implementar Autenticação | 10 dias | 7 dias
 Implementar Https | 5 dias | 14 dias
 
-* # 4.4 Desempenho de Qualidade
+### 4.4 Desempenho de Qualidade
 
    
 Plano de qualidade | Empresa seguida | Fornecedor seguido | # Defeitos | # Modificações 
@@ -85,7 +85,7 @@ Realizar reuniões semanais com a equipe de gestores de projeto em conjunto com 
 
 ## 5 Encerramento do Projeto
 
-   * # 5.1 Gestão de Comunicação
+   ### 5.1 Gestão de Comunicação
 
    As comunicações entre gestores de projeto e desenvolvedores foram feitas principalmente pela plataforma Teams. Reuniões semanais assíncronas eram 
    feitas para saber do andamento do projeto e das necessidades dos desenvolvedores.  
@@ -99,7 +99,7 @@ Realizar reuniões semanais com a equipe de gestores de projeto em conjunto com 
 
    Os gestores então tentaram contatar mais vezes, e sem um dia fixo os desenvolvedores em busca de resposta. 
 
-   * # 5.2 Gestão de riscos
+   ### 5.2 Gestão de riscos
 
    * ## Métricas usadas quanto ao Risk Score
      * Risk Score <= 15: Provavelmente não irá acontecer
@@ -116,7 +116,7 @@ R04 | Entregas fora dos prazos | 1- Entregas dos desenvolvedores sendo realizada
 R05 | Desenvolvedores insuficientes | Menos de 2 desenvolvedores atuando no projeto | Cancelamento do projeto por critério de desenvolvedores insuficientes | Cancelamento | Não se aplica | 5% | 100 | 5 | Aceitar | Nenhuma | Haviam desenvolvedores suficientes
 
 
-   * # 5.3 Relatório de lições aprendidas
+   ### 5.3 Relatório de lições aprendidas
 
 Assunto | Lições de sucesso | Lições malsucedidas
 -- | -- | --
