@@ -9,24 +9,27 @@
 
    * # 5.1 Gestão de Comunicação
 
-As comunicações entre gestores de projeto e desenvolvedores foram feitas principalmente pela plataforma Teams. Reuniões semanais assíncronas eram feitas para saber do andamento do projeto e das necessidades dos desenvolvedores.  
-As comunicações entre gestores de projetos foi feita presencialmente no CEFET/RJ - Maracanã e no WhatsApp. Elas eram para discutir o que foi feito e acompanhar o progresso da equipe. 
+   As comunicações entre gestores de projeto e desenvolvedores foram feitas principalmente pela plataforma Teams. Reuniões semanais assíncronas eram 
+   feitas para saber do andamento do projeto e das necessidades dos desenvolvedores.  
+   As comunicações entre gestores de projetos foi feita presencialmente no CEFET/RJ - Maracanã e no WhatsApp. Elas eram para discutir o que foi feito e 
+   acompanhar o progresso da equipe. 
 
-As dos desenvolvedores eram pelo WhatsApp. Essas eram feitas para dividir tarefas, discutir e resolver problemas. 
+   As dos desenvolvedores eram pelo WhatsApp. Essas eram feitas para dividir tarefas, discutir e resolver problemas. 
 
-A maioria das comunicações foi feita de maneira satisfatória, com exceção da comunicação entre os gestores e desenvolvedores. Algumas vezes as respostas dos desenvolvedores por um tempo não existiram e por outro foram atrasadas. 
+   A maioria das comunicações foi feita de maneira satisfatória, com exceção da comunicação entre os gestores e desenvolvedores. Algumas vezes as 
+   respostas dos desenvolvedores por um tempo não existiram e por outro foram atrasadas. 
 
-Os gestores então tentaram contatar mais vezes, e sem um dia fixo os desenvolvedores em busca de resposta. 
+   Os gestores então tentaram contatar mais vezes, e sem um dia fixo os desenvolvedores em busca de resposta. 
 
    * # 5.2 Gestão de riscos
 
-* ## Métricas usadas quanto ao Risk Score
-  * Risk Score <= 15: Provavelmente não irá acontecer
-  * Risk Score <= 35: Chances moderadamente baixas de acontecer
-  * Risk Score <= 70: Chances moderadamente altas de acontecer
-  * Risk Score > 70: Provavelmente irá acontecer
+   * ## Métricas usadas quanto ao Risk Score
+     * Risk Score <= 15: Provavelmente não irá acontecer
+     * Risk Score <= 35: Chances moderadamente baixas de acontecer
+     * Risk Score <= 70: Chances moderadamente altas de acontecer
+     * Risk Score > 70: Provavelmente irá acontecer
 
-Id do risco | Nome do risco | Causas | Consequências | Impacto no calendário | Impacto de custo | Probabilidade de ocorrência (PO) | Impacto<br>(1-100) | Risk Score<br>(PO * Impacto) | Estratégia | Ação de resposta | Resolução
+   Id do risco | Nome do risco | Causas | Consequências | Impacto no calendário | Impacto de custo | Probabilidade de ocorrência (PO) | Impacto<br>(1- 100) | Risk Score<br>(PO * Impacto) | Estratégia | Ação de resposta | Resolução
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 R01 | Entrega com falha na experiência de usuário | Design não intuitivo, falhas de usabilidade, desempenho ruim | Perda de Clientes | 2-3 semanas | R$3.000,00-R$4.500,00 | 40% | 50 | 20 | Prevenir | Realizar testes de usabilidade, implementar melhorias com base no feedback dos usuários e dos stakeholders | Prevenido
 R02 | Entrega com falhas no sistema de pagamento | Integração inadequada com sistemas de pagamento, falhas de software | Perda de vendas, falha em compras | 2 semanas | R$3.000,00 | 20% | 100 | 20 | Prevenir | Reforçar testes de integração, monitorar transações | Prevenido
