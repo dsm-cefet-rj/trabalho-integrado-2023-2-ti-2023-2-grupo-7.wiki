@@ -8,7 +8,7 @@
 
 Marco | Tempo Estimado | Tempo Real
 -- | -- | --
-<br>Gerencia do Projeto | 70 dias ou 90 dias(?) | 120 dias<br>
+Gerencia do Projeto | 70 dias ou 90 dias(?) | 120 dias
 
 
 * # 5 Encerramento do Projeto
