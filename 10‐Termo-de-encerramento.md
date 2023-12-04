@@ -25,6 +25,14 @@
    * # 4.1 Critérios de Sucesso
 
    * # 4.2 Desempenho Orçamentário 
+
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/143222544/9c16f651-6610-4ff3-840d-4c11f2e0ae0f)
+
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/143222544/28f60930-73ce-4092-8fc6-fbd3517cc576)
+
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/143222544/7ba7a0f2-c862-421b-8aa4-f410ed7e55a6)
+
+
    
    * # 4.3 Desempenho do Cronograma 
 
