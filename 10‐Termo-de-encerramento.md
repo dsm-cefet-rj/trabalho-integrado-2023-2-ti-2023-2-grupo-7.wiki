@@ -8,7 +8,7 @@
 
 Marco | Tempo Estimado | Tempo Real
 -- | -- | --
-**Gerencia do Projeto | 70 dias ou 90 dias(?) | 120 dias**
+**Gerencia do Projeto** | 70 dias ou 90 dias(?) | **120 dias**
 **Planejamento Finalizado | 34 dias | 51 dias**
 Termo de Abertura | 16 dias | 23 dias
 Planejamento de Escopo e Tempo | 6 dias | 7 dias
