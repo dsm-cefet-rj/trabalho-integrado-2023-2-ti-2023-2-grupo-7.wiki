@@ -32,6 +32,16 @@ Project Owner | Diogo Mendonça
 
    * # 4.1 Critérios de Sucesso
 
+Categoria | Critério | O que medir | Medição de Fechamento
+-- | -- | -- | --
+  | Mostrar no catálogo quando um produto estiver em falta no estoque | Mostrar no catálogo quando um produto estiver em falta no estoque |  
+  | Notificar no catálogo quando um produto estiver em suas últimas unidades | Notificar no catálogo quando um produto estiver em suas últimas unidades |  
+  | Notificar ao cliente, no momento em que ele adiciona no carrinho, caso ele tente comprar mais unidades de um produto do que as presentes em estoque | Notificar ao cliente, no momento em que ele adiciona no carrinho, caso ele tente comprar mais unidades de um produto do que as presentes em estoque |  
+
+<!--EndFragment-->
+</body>
+</html>
+
    * # 4.2 Desempenho Orçamentário 
 
 ![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-ti-2023-2-grupo-7/assets/143222544/9c16f651-6610-4ff3-840d-4c11f2e0ae0f)
