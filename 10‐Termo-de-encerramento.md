@@ -29,7 +29,7 @@
      * Risk Score <= 70: Chances moderadamente altas de acontecer
      * Risk Score > 70: Provavelmente irá acontecer
 
-   Id do risco | Nome do risco | Causas | Consequências | Impacto no calendário | Impacto de custo | Probabilidade de ocorrência (PO) | Impacto<br>(1- 100) | Risk Score<br>(PO * Impacto) | Estratégia | Ação de resposta | Resolução
+Id do risco | Nome do risco | Causas | Consequências | Impacto no calendário | Impacto de custo | Probabilidade de ocorrência (PO) | Impacto<br>(1- 100) | Risk Score<br>(PO * Impacto) | Estratégia | Ação de resposta | Resolução
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 R01 | Entrega com falha na experiência de usuário | Design não intuitivo, falhas de usabilidade, desempenho ruim | Perda de Clientes | 2-3 semanas | R$3.000,00-R$4.500,00 | 40% | 50 | 20 | Prevenir | Realizar testes de usabilidade, implementar melhorias com base no feedback dos usuários e dos stakeholders | Prevenido
 R02 | Entrega com falhas no sistema de pagamento | Integração inadequada com sistemas de pagamento, falhas de software | Perda de vendas, falha em compras | 2 semanas | R$3.000,00 | 20% | 100 | 20 | Prevenir | Reforçar testes de integração, monitorar transações | Prevenido
