@@ -31,6 +31,14 @@ Back-End com MongoDB | 10 dias | 14 dias
 Implementar Autenticação | 10 dias | 7 dias
 Implementar Https | 5 dias | 14 dias
 
+* # 4.4 Desempenho de Qualidade
+
+   
+Plano de qualidade | Empresa seguida | Fornecedor seguido | # Defeitos | # Modificações 
+-- | -- | --
+Realizar reuniões semanais com a equipe de gestores de projeto em conjunto com os desenvolvedores, com o fim de acompanharmos com mais detalhes o desenvolvimento do sistema, além de termos um controle melhor de eventuais erros que possam surgir. | Estratégia amplamente utilizada no mercado, nenhuma empresa foi usada especificamente como referência. | Estratégia amplamente utilizada no mercado, nenhum fornecedor foi usado especificamente como referência. | Aumento na frequência de tentativas de comunicação entre as equipes, fez com que o acompanhamento quase nulo se torna-se algo, que mesmo sem uma rotina exata, acontecia toda semana. |  Em virtude da não execução de nenhuma tarefa por dos desenvolvedores, inicialmente, logo após o desenvolvimento do plano de qualidade, além de demora em obter respostas, não foi possível executar os planos de qualidade previstos. 
+
+
 * # 5 Encerramento do Projeto
 
    * # 5.1 Gestão de Comunicação
