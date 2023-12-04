@@ -7,7 +7,7 @@
 
 * # 5 Encerramento do Projeto
 
-* # 5.1 Gestão de Comunicação
+   * # 5.1 Gestão de Comunicação
 
 As comunicações entre gestores de projeto e desenvolvedores foram feitas principalmente pela plataforma Teams. Reuniões semanais assíncronas eram feitas para saber do andamento do projeto e das necessidades dos desenvolvedores.  
 As comunicações entre gestores de projetos foi feita presencialmente no CEFET/RJ - Maracanã e no WhatsApp. Elas eram para discutir o que foi feito e acompanhar o progresso da equipe. 
@@ -18,7 +18,7 @@ A maioria das comunicações foi feita de maneira satisfatória, com exceção d
 
 Os gestores então tentaram contatar mais vezes, e sem um dia fixo os desenvolvedores em busca de resposta. 
 
-* # 5.2 Gestão de riscos
+   * # 5.2 Gestão de riscos
 
 * ## Métricas usadas quanto ao Risk Score
   * Risk Score <= 15: Provavelmente não irá acontecer
@@ -35,7 +35,7 @@ R04 | Entregas fora dos prazos | 1- Entregas dos desenvolvedores sendo realizada
 R05 | Desenvolvedores insuficientes | Menos de 2 desenvolvedores atuando no projeto | Cancelamento do projeto por critério de desenvolvedores insuficientes | Cancelamento | Não se aplica | 5% | 100 | 5 | Aceitar | Nenhuma | Haviam desenvolvedores suficientes
 
 
-* # 5.3 Relatório de lições aprendidas
+   * # 5.3 Relatório de lições aprendidas
 
 Assunto | Lições de sucesso | Lições malsucedidas
 -- | -- | --
