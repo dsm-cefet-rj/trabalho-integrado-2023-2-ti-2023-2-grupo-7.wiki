@@ -8,8 +8,28 @@
 
 Marco | Tempo Estimado | Tempo Real
 -- | -- | --
-Gerencia do Projeto | 70 dias ou 90 dias(?) | 120 dias
-
+**Gerencia do Projeto | 70 dias ou 90 dias(?) | 120 dias**
+**Planejamento Finalizado | 34 dias | 51 dias**
+Termo de Abertura | 16 dias | 23 dias
+Planejamento de Escopo e Tempo | 6 dias | 7 dias
+Planejamento de Custos e Qualidade | 6 dias | 7 dias
+Planejamento das Comunicações e de Riscos | 6 dias | 14 dias.
+**Monitoramento e Controle | 20 dias | 35 dias**
+Monitorar/Controlar Integração e Escopo | 5 dias | 14 dias
+Monitorar/Controlar Cronograma e Recursos | 5 dias | 7 dias
+Monitorar/Controlar Qualidade e Comunicação | 5 dias | 7 dias
+Monitorar/Controlar Riscos | 5 dias | 7 dias.
+Encerramento do Projeto | 10 dias | 35 dias.
+**Entrega do Software | 82 dias | 120 dias**
+**Front-End | 31 dias | 37 dias**
+Protótipo de Tela | 11 dias | 23 dias
+Componetização do Front-End com React | 12 dias | 7 dias
+Implementação do CRUD | 10 dias | 7 dias
+**Back-End | 35 dias | 49 dias**
+Back-End com variáveis locais | 5 dias | 14 dias
+Back-End com MongoDB | 10 dias | 14 dias
+Implementar Autenticação | 10 dias | 7 dias
+Implementar Https | 5 dias | 14 dias
 
 * # 5 Encerramento do Projeto
 
