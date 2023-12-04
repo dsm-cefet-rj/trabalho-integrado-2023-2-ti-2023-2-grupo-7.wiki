@@ -1,6 +1,6 @@
 # Relatório de conclusão do projeto 
 
-## * # 1. Informações do Projeto 
+## 1. Informações do Projeto 
 
 Nome do Projeto: | Grife Fashion
 -- | --
@@ -10,11 +10,11 @@ Data de Submissão: | 04/12/2023
 Project Owner | Diogo Mendonça
 
 
-## * # 2. Objetivo do Relatório de Encerramento do Projeto 
+## 2. Objetivo do Relatório de Encerramento do Projeto 
 
    O Relatório de Conclusão do Projeto é o documento final produzido para o projeto e é usado pelo patrocinador, pelo comitê diretor e pela alta administração para avaliar o sucesso do projeto, identificar as melhores práticas para projetos futuros, resolver todas as questões em aberto e encerrar formalmente o projeto. 
 
-* # 3. Metas do relatório de encerramento do projeto 
+## 3. Metas do relatório de encerramento do projeto 
 
    Este Relatório de Encerramento do Projeto foi criado para atingir os seguintes objetivos: 
 
@@ -28,7 +28,7 @@ Project Owner | Diogo Mendonça
 
      - Identifique os destaques do projeto e as melhores práticas para projetos futuros 
 
-* # 4 Métricas do Projeto
+## 4 Métricas do Projeto
 
    * # 4.1 Critérios de Sucesso
 
@@ -83,7 +83,7 @@ Plano de qualidade | Empresa seguida | Fornecedor seguido | # Defeitos | # Modif
 Realizar reuniões semanais com a equipe de gestores de projeto em conjunto com os desenvolvedores, com o fim de acompanharmos com mais detalhes o desenvolvimento do sistema, além de termos um controle melhor de eventuais erros que possam surgir. | Estratégia amplamente utilizada no mercado, nenhuma empresa foi usada especificamente como referência. | Estratégia amplamente utilizada no mercado, nenhum fornecedor foi usado especificamente como referência. | Aumento na frequência de tentativas de comunicação entre as equipes, fez com que o acompanhamento quase nulo se torna-se algo, que mesmo sem uma rotina exata, acontecia toda semana. |  Em virtude da não execução de nenhuma tarefa por dos desenvolvedores, inicialmente, logo após o desenvolvimento do plano de qualidade, além de demora em obter respostas, não foi possível executar os planos de qualidade previstos. 
 
 
-* # 5 Encerramento do Projeto
+## 5 Encerramento do Projeto
 
    * # 5.1 Gestão de Comunicação
 
