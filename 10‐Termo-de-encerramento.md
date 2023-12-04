@@ -35,7 +35,7 @@ Project Owner | Diogo Mendonça
 Categoria | Critério | O que medir | Medição de Fechamento
 -- | -- | -- | --
   | Mostrar no catálogo quando um produto estiver em falta no estoque | Mostrar no catálogo quando um produto estiver em falta no estoque | Como os desenvolvedores optaram por atualizar o estoque manualmente, não houve ocorrências de problemas com um produto sem estoque sem conhecimento dos usuários 
-  | Notificar no catálogo quando um produto estiver em suas últimas unidades | Notificar no catálogo quando um produto estiver em suas últimas unidades |  
+  | Notificar no catálogo quando um produto estiver em suas últimas unidades | Notificar no catálogo quando um produto estiver em suas últimas unidades | Como os desenvolvedores optaram por atualizar o estoque manualmente, não houve ocorrências de problemas com um valor mínimo 
   | Notificar ao cliente, no momento em que ele adiciona no carrinho, caso ele tente comprar mais unidades de um produto do que as presentes em estoque | Notificar ao cliente, no momento em que ele adiciona no carrinho, caso ele tente comprar mais unidades de um produto do que as presentes em estoque |  
 
    ### 4.2 Desempenho Orçamentário 
