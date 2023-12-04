@@ -38,7 +38,7 @@ R04 | Entregas fora dos prazos | 1- Entregas dos desenvolvedores sendo realizada
 R05 | Desenvolvedores insuficientes | Menos de 2 desenvolvedores atuando no projeto | Cancelamento do projeto por critério de desenvolvedores insuficientes | Cancelamento | Não se aplica | 5% | 100 | 5 | Aceitar | Nenhuma | Haviam desenvolvedores suficientes
 
 
-      * # 5.3 Relatório de lições aprendidas
+   * # 5.3 Relatório de lições aprendidas
 
 Assunto | Lições de sucesso | Lições malsucedidas
 -- | -- | --
