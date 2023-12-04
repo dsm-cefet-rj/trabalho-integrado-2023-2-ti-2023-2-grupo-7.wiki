@@ -1,6 +1,6 @@
 # Relatório de conclusão do projeto 
 
-## 1. Informações do Projeto 
+## * # 1. Informações do Projeto 
 
 Nome do Projeto: | Grife Fashion
 -- | --
@@ -10,7 +10,7 @@ Data de Submissão: | 04/12/2023
 Project Owner | Diogo Mendonça
 
 
-* # 2. Objetivo do Relatório de Encerramento do Projeto 
+## * # 2. Objetivo do Relatório de Encerramento do Projeto 
 
    O Relatório de Conclusão do Projeto é o documento final produzido para o projeto e é usado pelo patrocinador, pelo comitê diretor e pela alta administração para avaliar o sucesso do projeto, identificar as melhores práticas para projetos futuros, resolver todas as questões em aberto e encerrar formalmente o projeto. 
 
