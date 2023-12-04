@@ -1,3 +1,20 @@
+* # 4 Métricas do Projeto
+
+* # 4.1 Métricas do Projeto
+
+<html>
+<body>
+<!--StartFragment-->
+Categoria | Critério | O que medir | Medição de Fechamento
+-- | -- | -- | --
+  | Mostrar no catálogo quando um produto estiver em falta no estoque |   |  
+  | Notificar no catálogo quando um produto estiver em suas últimas unidades |   |  
+  | Notificar ao cliente, no momento em que ele adiciona no carrinho, caso ele tente comprar mais unidades de um produto do que as presentes em estoque |   |  
+
+<!--EndFragment-->
+</body>
+</html>
+
 * # 5 Encerramento do Projeto
 
 * # 5.1 Gestão de Comunicação
